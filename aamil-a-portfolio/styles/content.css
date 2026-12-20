@@ -1,0 +1,696 @@
+/* ==========================================================================
+   Beyond the Code, Education and Certifications
+   ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* Beyond the Code                                                            */
+/* -------------------------------------------------------------------------- */
+
+.beyond__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: clamp(12px, 1.4vw, 18px);
+}
+
+.beyond__cell {
+  display: flex;
+  min-width: 0;
+}
+
+.beyond__cell > * {
+  width: 100%;
+}
+
+.beyond__cell--leadership,
+.beyond__cell--communication,
+.beyond__cell--character {
+  grid-column: span 4;
+}
+
+.beyond__card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  padding: clamp(16px, 1.8vw, 24px);
+  border-radius: var(--radius-md);
+}
+
+/* Beyond cards ------------------------------------------------------------- */
+
+.beyond__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.beyond__card-index {
+  color: var(--accent-bright);
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+}
+
+.beyond__card-label {
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.beyond__card h3 {
+  margin-bottom: 8px;
+  font-size: clamp(1.2rem, 1.5vw, 1.5rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.beyond__card-desc {
+  margin-bottom: 12px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.62;
+}
+
+.beyond__points {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.beyond__points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--text-2);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.42;
+}
+
+.beyond__bullet {
+  width: 5px;
+  height: 5px;
+  flex-shrink: 0;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--accent-bright);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+@media (max-width: 1000px) {
+  .beyond__cell--leadership,
+  .beyond__cell--communication {
+    grid-column: span 6;
+  }
+
+  .beyond__cell--character {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .beyond__cell--leadership,
+  .beyond__cell--communication,
+  .beyond__cell--character {
+    grid-column: 1 / -1;
+  }
+
+  .beyond__card {
+    padding: 16px;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Education                                                                  */
+/* -------------------------------------------------------------------------- */
+
+.education__card {
+  overflow: hidden;
+  padding: clamp(18px, 2vw, 28px);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(140deg, var(--accent-soft), transparent 40%),
+    linear-gradient(150deg, var(--glass-highlight), transparent 32%),
+    var(--glass-bg);
+}
+
+.education__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: end;
+  gap: clamp(16px, 3vw, 44px);
+  margin-bottom: clamp(12px, 1.8vh, 20px);
+}
+
+.education__eyebrow-index {
+  margin-right: 10px;
+  color: var(--accent-bright);
+}
+
+.education__title {
+  margin-top: 8px;
+  font-size: clamp(1.7rem, 3vw, 2.7rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.education__intro {
+  justify-self: end;
+  max-width: 46ch;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.education__timeline {
+  position: relative;
+  padding-top: 0;
+}
+
+.education__rail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--accent-bright);
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+}
+
+.education__rail-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--accent-bright);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.education__rail-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-bright), var(--line));
+  opacity: 0.6;
+}
+
+.education__entry {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: clamp(12px, 1.8vw, 20px);
+  padding: clamp(14px, 1.8vw, 20px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.education__index {
+  padding-top: 3px;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.education__main {
+  min-width: 0;
+}
+
+.education__kicker {
+  margin-bottom: 4px;
+  color: var(--accent-bright);
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+}
+
+.education__degree {
+  margin-bottom: 6px;
+  font-size: clamp(1.2rem, 1.8vw, 1.6rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.14;
+}
+
+.education__institution {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.education__institution strong {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.education__institution span::before {
+  content: "·";
+  margin-right: 10px;
+  color: var(--text-faint);
+}
+
+.education__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.education__tags span {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-2);
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+.education__status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--accent-bright);
+}
+
+.education__status span {
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+}
+
+.education__status small {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.52rem;
+  letter-spacing: 0.14em;
+}
+
+.education__note {
+  max-width: 86ch;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .education__head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .education__intro {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 760px) {
+  .education__entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .education__index {
+    padding-top: 0;
+  }
+
+  .education__status {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 520px) {
+  .education__card {
+    padding: 18px 14px;
+  }
+
+  .education__status {
+    width: 100%;
+  }
+
+  .education__institution span::before {
+    display: none;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Certifications                                                             */
+/* -------------------------------------------------------------------------- */
+
+.certs__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(12px, 1.4vw, 16px);
+  perspective: 1400px;
+}
+
+.certs__cell {
+  display: flex;
+  min-width: 0;
+}
+
+.certs__cell--lg {
+  grid-column: span 3;
+}
+
+.certs__cell--md {
+  grid-column: span 2;
+}
+
+.certs__cell > * {
+  width: 100%;
+}
+
+.cert-card {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --glow-x: 50%;
+  --glow-y: 50%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  overflow: hidden;
+  padding: clamp(14px, 1.5vw, 18px);
+  border-radius: var(--radius-md);
+  transform: perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
+  transition: transform 0.35s var(--ease-out), border-color 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.cert-card:hover {
+  border-color: var(--glass-border-strong);
+  box-shadow: var(--shadow), 0 0 38px -18px var(--accent-glow), inset 0 1px 0 var(--glass-highlight);
+}
+
+.cert-card__glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(360px circle at var(--glow-x) var(--glow-y), var(--accent-soft), transparent 62%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.cert-card:hover .cert-card__glow {
+  opacity: 1;
+}
+
+/* Full-card button sits under the credential link but over the card content. */
+.cert-card__open {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.cert-card__open:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 3px;
+  border-radius: var(--radius-md);
+}
+
+.cert-card__top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cert-card__top-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cert-card__index {
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.54rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+}
+
+.cert-card__badge {
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-2);
+  font-family: var(--font-display);
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.cert-card__badge.is-pending {
+  border-color: var(--accent-bright);
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+}
+
+.cert-card__open-cue {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-muted);
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.3s var(--ease-out);
+}
+
+.cert-card:hover .cert-card__open-cue,
+.cert-card:focus-within .cert-card__open-cue {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  transform: translate(2px, -2px);
+}
+
+.cert-card__body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.cert-card__mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.cert-card:hover .cert-card__mark {
+  border-color: var(--accent-bright);
+  color: var(--accent-bright);
+}
+
+.cert-card__body > div {
+  min-width: 0;
+}
+
+.cert-card__issuer {
+  margin-bottom: 3px;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  line-height: 1.45;
+  text-transform: uppercase;
+}
+
+.cert-card__title {
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: clamp(0.98rem, 1.15vw, 1.14rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+.cert-card__pending {
+  margin-bottom: 4px;
+  color: var(--accent-bright);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.cert-card__focus {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.cert-card__foot {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.cert-card__verify {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-bright);
+  font-family: var(--font-display);
+  font-size: 0.57rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+a.cert-card__verify:hover {
+  color: var(--text);
+}
+
+.cert-card__verify--pending {
+  color: var(--text-muted);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.65rem;
+  pointer-events: none;
+}
+
+.cert-card__verify--pending svg {
+  color: var(--text-faint);
+}
+
+.cert-card__meta {
+  color: var(--text-faint);
+  font-size: 0.63rem;
+  line-height: 1.45;
+}
+
+.certs__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.certs__note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--accent-bright);
+}
+
+@media (max-width: 1040px) {
+  .certs__cell--lg,
+  .certs__cell--md {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 860px) {
+  .certs__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .certs__cell--lg,
+  .certs__cell--md {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 620px) {
+  .certs__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cert-card {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-fallback__orb,
+  .hero__scroll-track i {
+    animation: none;
+  }
+}
